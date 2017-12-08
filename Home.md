@@ -43,6 +43,9 @@ Log is written to msg_log table. So create it before a run.
   		`,creation_date   DATE DEFAULT SYSDATE`
  		`,log_date        VARCHAR2(255)`
 		`); `
+***
 
+
+Run DummyJava3 Main method to test log4j2 logging to DB.
 
 

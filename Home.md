@@ -13,7 +13,7 @@ Logback requires that logging tables are created prior to run. Oracle sql script
 
 Run logback  DummyJava main method.
 
-## log4j 
+### log4j 
 log4j uses log4j.properties_orig configuration file. Change DB.URL, DB.user, DB.password. 
 Log is written to msg_log table. So create it a run. 
 
@@ -29,7 +29,7 @@ CREATE TABLE msg_log(
 
 run DummyJava2 main method to test logging.
 
-## log4j2
+### log4j2
 log4j2 uses log4j2.xml_orig configuration file. DummyJava3ConnFak class get the DB connection. Change DummyJava3ConnFak's final strings USR, PWD and DB_CONN_STR accordingly to your env.
 
 Log is written to msg_log table. So create it a run. 

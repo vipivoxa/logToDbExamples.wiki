@@ -15,34 +15,34 @@ Run logback  DummyJava main method.
 
 ### log4j 
 log4j uses log4j.properties_orig configuration file. Change DB.URL, DB.user, DB.password. 
-Log is written to msg_log table. So create it a run. 
-
-CREATE TABLE msg_log(
-   		 user_id         VARCHAR2(255)
-   		,obj			 VARCHAR2(2000)
-  		,msg             VARCHAR2(2000)
-  		,msg_type        VARCHAR2(10)
-  		,msg_level       VARCHAR2(10)  	
-  		,creation_date   DATE DEFAULT SYSDATE
- 		,log_date        VARCHAR2(255)
-		); 
+Log is written to msg_log table. So create it before a run. 
+`// table creation script`
+`CREATE TABLE msg_log(`
+   		 `user_id         VARCHAR2(255)`
+   		`,obj			 VARCHAR2(2000)`
+  		`,msg             VARCHAR2(2000)`
+  		`,msg_type        VARCHAR2(10)`
+  		`,msg_level       VARCHAR2(10)  	`
+  		`,creation_date   DATE DEFAULT SYSDATE`
+ 		`,log_date        VARCHAR2(255)`
+		`); `
 
 run DummyJava2 main method to test logging.
 
 ### log4j2
 log4j2 uses log4j2.xml_orig configuration file. DummyJava3ConnFak class get the DB connection. Change DummyJava3ConnFak's final strings USR, PWD and DB_CONN_STR accordingly to your env.
 
-Log is written to msg_log table. So create it a run. 
+Log is written to msg_log table. So create it before a run. 
 
-CREATE TABLE msg_log(
-   		 user_id         VARCHAR2(255)
-   		,obj			 VARCHAR2(2000)
-  		,msg             VARCHAR2(2000)
-  		,msg_type        VARCHAR2(10)
-  		,msg_level       VARCHAR2(10)  	
-  		,creation_date   DATE DEFAULT SYSDATE
- 		,log_date        VARCHAR2(255)
-		); 
+`CREATE TABLE msg_log(`
+   		 `user_id         VARCHAR2(255)`
+   		`,obj			 VARCHAR2(2000)`
+  		`,msg             VARCHAR2(2000)`
+  		`,msg_type        VARCHAR2(10)`
+  		`,msg_level       VARCHAR2(10)  	`
+  		`,creation_date   DATE DEFAULT SYSDATE`
+ 		`,log_date        VARCHAR2(255)`
+		`); `
 
 
 

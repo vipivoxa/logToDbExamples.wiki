@@ -1,11 +1,13 @@
 Welcome to the logToDbExamples wiki!
 
-DB appender use examples. DB Oracle. 
-Prior to run you have to place ojdbc jar into the project classpath. I have used ojdbc7.jar and placed it in /libs directory.
+logging to DB Oracle tables. 
 
 * logback
 * log4j
 * log4j2
+
+Prior to run place ojdbc jar into the project classpath. _(I've used ojdbc7.jar and placed it in /libs directory)_
+
 
 ### logback
 Logback uses logback.xml configuration file. Change connectionSource url, usr and password. 
